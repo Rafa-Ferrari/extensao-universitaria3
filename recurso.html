@@ -1,0 +1,453 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Recursos educativos sobre violência doméstica, direitos e proteção das mulheres.">
+    <title>Recursos | Vozes que Protegem</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .secao-recursos {
+            background: white;
+            padding: 25px;
+            margin: 25px 0;
+            border-radius: 15px;
+            box-shadow: 0 3px 12px rgba(80, 40, 100, 0.08);
+        }
+
+        .pergunta {
+            width: 100%;
+            padding: 15px;
+            margin: 8px 0;
+            border: none;
+            border-radius: 10px;
+            background: #e6d5f0;
+            color: #713b91;
+            font-size: 16px;
+            font-weight: bold;
+            text-align: left;
+            cursor: pointer;
+        }
+
+        .resposta {
+            display: none;
+            padding: 15px;
+            background: #f8f3fc;
+            border-radius: 10px;
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+
+        .controles button,
+        .botao-quiz {
+            background: #713b91;
+            color: white;
+            border: none;
+            padding: 12px 18px;
+            margin: 5px;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        .controles button:hover,
+        .botao-quiz:hover {
+            background: #54296f;
+        }
+
+        .alto-contraste {
+            background: #111 !important;
+            color: white !important;
+        }
+
+        .alto-contraste .secao-recursos,
+        .alto-contraste .resposta {
+            background: #222 !important;
+            color: white !important;
+        }
+
+        .opcao-quiz {
+            display: block;
+            margin: 12px 0;
+            padding: 12px;
+            background: #f8f3fc;
+            border-radius: 10px;
+        }
+
+        .opcao-quiz label {
+            cursor: pointer;
+        }
+
+        #resultado {
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        .secao-recursos a {
+            color: #713b91;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Vozes que Protegem</h1>
+    <p>Informação, acolhimento e conscientização</p>
+
+    <nav class="menu-principal">
+        <a href="index.html">Início</a>
+        <a href="violencia.html">Conheça a Violência</a>
+        <a href="direitos.html">Seus Direitos</a>
+        <a href="ajuda.html">Onde Buscar Ajuda</a>
+        <a href="prevencao.html">Prevenção</a>
+        <a href="recursos.html">Recursos</a>
+        <a href="sobre.html">Sobre o Projeto</a>
+    </nav>
+</header>
+
+<main class="pagina-violencia">
+
+    <section class="introducao">
+        <h2>Recursos e informações</h2>
+
+        <p>
+            Nesta página você encontra informações educativas,
+            orientações de segurança, perguntas frequentes e
+            atividades para aprender mais sobre a violência doméstica.
+        </p>
+    </section>
+
+    <section class="secao-recursos">
+        <h2>♿ Acessibilidade</h2>
+
+        <p>
+            Utilize os controles abaixo para facilitar a leitura
+            do conteúdo.
+        </p>
+
+        <div class="controles">
+            <button onclick="alterarFonte(1)">Aumentar fonte +</button>
+            <button onclick="alterarFonte(-1)">Diminuir fonte -</button>
+            <button onclick="alternarContraste()">Alto contraste</button>
+            <button onclick="restaurarPagina()">Restaurar</button>
+        </div>
+    </section>
+
+    <section class="secao-recursos">
+        <h2>Perguntas frequentes</h2>
+
+        <button class="pergunta" onclick="mostrarResposta(1)">
+            1. O que é violência doméstica?
+        </button>
+
+        <div class="resposta" id="resposta1">
+            É qualquer ação ou omissão baseada no gênero que cause
+            morte, lesão, sofrimento físico, sexual ou psicológico,
+            além de dano moral ou patrimonial, no contexto previsto
+            pela Lei Maria da Penha.
+        </div>
+
+        <button class="pergunta" onclick="mostrarResposta(2)">
+            2. Quais são os tipos de violência?
+        </button>
+
+        <div class="resposta" id="resposta2">
+            A Lei Maria da Penha reconhece cinco formas:
+            física, psicológica, sexual, patrimonial e moral.
+        </div>
+
+        <button class="pergunta" onclick="mostrarResposta(3)">
+            3. Onde posso pedir ajuda?
+        </button>
+
+        <div class="resposta" id="resposta3">
+            Em situação de emergência, ligue 190.
+            Para orientação e denúncias de violência contra a mulher,
+            ligue 180. Também é possível procurar uma Delegacia da
+            Mulher ou um Centro de Referência.
+        </div>
+
+        <button class="pergunta" onclick="mostrarResposta(4)">
+            4. Preciso denunciar imediatamente?
+        </button>
+
+        <div class="resposta" id="resposta4">
+            Você pode buscar orientação e acolhimento mesmo quando
+            ainda não sabe se deseja formalizar uma denúncia.
+            Procure um serviço especializado para conhecer as
+            possibilidades e receber apoio.
+        </div>
+
+        <button class="pergunta" onclick="mostrarResposta(5)">
+            5. Como posso ajudar alguém que sofre violência?
+        </button>
+
+        <div class="resposta" id="resposta5">
+            Escute sem julgar, respeite as decisões da pessoa,
+            ofereça apoio e ajude a encontrar serviços especializados.
+            Evite confrontar o agressor, pois isso pode aumentar o risco.
+        </div>
+    </section>
+
+    <section class="secao-recursos">
+        <h2>Orientações para um plano de segurança</h2>
+
+        <p>
+            Se você está vivendo uma situação de violência, pode ser
+            importante pensar em medidas para aumentar sua segurança.
+        </p>
+
+        <ul>
+            <li>Identifique pessoas de confiança que possam ajudar.</li>
+            <li>Tenha em mente um local seguro para onde possa ir.</li>
+            <li>Combine uma palavra de segurança com alguém de confiança.</li>
+            <li>Se for seguro, mantenha documentos importantes acessíveis.</li>
+            <li>Procure orientação em um serviço especializado.</li>
+        </ul>
+
+        <p>
+            <strong>Importante:</strong> não faça nada que possa aumentar
+            seu risco. Se seu celular ou computador for monitorado,
+            procure ajuda por um dispositivo seguro, se possível.
+        </p>
+    </section>
+
+    <section class="secao-recursos">
+        <h2>Quiz educativo</h2>
+
+        <p>
+            Teste seus conhecimentos sobre violência doméstica
+            e os direitos das mulheres.
+        </p>
+
+        <form id="quiz">
+
+            <h3>1. Qual é o número da Central de Atendimento à Mulher?</h3>
+
+            <div class="opcao-quiz">
+                <label>
+                    <input type="radio" name="q1" value="a">
+                    190
+                </label>
+            </div>
+
+            <div class="opcao-quiz">
+                <label>
+                    <input type="radio" name="q1" value="b">
+                    180
+                </label>
+            </div>
+
+            <div class="opcao-quiz">
+                <label>
+                    <input type="radio" name="q1" value="c">
+                    192
+                </label>
+            </div>
+
+            <h3>2. Quantas formas de violência são reconhecidas no artigo 7º da Lei Maria da Penha?</h3>
+
+            <div class="opcao-quiz">
+                <label>
+                    <input type="radio" name="q2" value="a">
+                    Três
+                </label>
+            </div>
+
+            <div class="opcao-quiz">
+                <label>
+                    <input type="radio" name="q2" value="b">
+                    Cinco
+                </label>
+            </div>
+
+            <div class="opcao-quiz">
+                <label>
+                    <input type="radio" name="q2" value="c">
+                    Sete
+                </label>
+            </div>
+
+            <h3>3. Qual número deve ser chamado em uma emergência policial?</h3>
+
+            <div class="opcao-quiz">
+                <label>
+                    <input type="radio" name="q3" value="a">
+                    190
+                </label>
+            </div>
+
+            <div class="opcao-quiz">
+                <label>
+                    <input type="radio" name="q3" value="b">
+                    180
+                </label>
+            </div>
+
+            <div class="opcao-quiz">
+                <label>
+                    <input type="radio" name="q3" value="c">
+                    193
+                </label>
+            </div>
+
+            <h3>4. Como apoiar uma mulher em situação de violência?</h3>
+
+            <div class="opcao-quiz">
+                <label>
+                    <input type="radio" name="q4" value="a">
+                    Julgar suas decisões.
+                </label>
+            </div>
+
+            <div class="opcao-quiz">
+                <label>
+                    <input type="radio" name="q4" value="b">
+                    Ignorar a situação.
+                </label>
+            </div>
+
+            <div class="opcao-quiz">
+                <label>
+                    <input type="radio" name="q4" value="c">
+                    Escutar, acolher e orientar.
+                </label>
+            </div>
+
+            <button type="button" class="botao-quiz"
+                onclick="corrigirQuiz()">
+                Ver resultado
+            </button>
+
+            <button type="reset" class="botao-quiz"
+                onclick="limparResultado()">
+                Refazer quiz
+            </button>
+
+        </form>
+
+        <div id="resultado" aria-live="polite"></div>
+    </section>
+
+    <section class="secao-recursos">
+        <h2>Informações oficiais</h2>
+
+        <ul>
+            <li>
+                <a href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm"
+                   target="_blank" rel="noopener noreferrer">
+                    Lei Maria da Penha – Lei nº 11.340/2006
+                </a>
+            </li>
+
+            <li>
+                <a href="https://www.gov.br/mulheres/pt-br/ligue180"
+                   target="_blank" rel="noopener noreferrer">
+                    Central de Atendimento à Mulher – Ligue 180
+                </a>
+            </li>
+
+            <li>
+                <a href="https://www.gov.br/mulheres/pt-br"
+                   target="_blank" rel="noopener noreferrer">
+                    Ministério das Mulheres
+                </a>
+            </li>
+        </ul>
+    </section>
+
+</main>
+
+<footer>
+    <p>Vozes que Protegem</p>
+    <p>Informação, respeito e proteção para todas as mulheres.</p>
+    <p>Projeto de Extensão Universitária</p>
+</footer>
+
+<script>
+    let tamanhoFonte = 16;
+
+    function alterarFonte(valor) {
+        tamanhoFonte += valor;
+
+        if (tamanhoFonte < 12) {
+            tamanhoFonte = 12;
+        }
+
+        if (tamanhoFonte > 24) {
+            tamanhoFonte = 24;
+        }
+
+        document.body.style.fontSize = tamanhoFonte + "px";
+    }
+
+    function alternarContraste() {
+        document.body.classList.toggle("alto-contraste");
+    }
+
+    function restaurarPagina() {
+        tamanhoFonte = 16;
+        document.body.style.fontSize = "16px";
+        document.body.classList.remove("alto-contraste");
+    }
+
+    function mostrarResposta(numero) {
+        const resposta = document.getElementById("resposta" + numero);
+
+        if (resposta.style.display === "block") {
+            resposta.style.display = "none";
+        } else {
+            resposta.style.display = "block";
+        }
+    }
+
+    function corrigirQuiz() {
+        const respostasCorretas = {
+            q1: "b",
+            q2: "b",
+            q3: "a",
+            q4: "c"
+        };
+
+        let pontos = 0;
+        let respondidas = 0;
+
+        for (let pergunta in respostasCorretas) {
+            const resposta = document.querySelector(
+                'input[name="' + pergunta + '"]:checked'
+            );
+
+            if (resposta) {
+                respondidas++;
+
+                if (resposta.value === respostasCorretas[pergunta]) {
+                    pontos++;
+                }
+            }
+        }
+
+        const resultado = document.getElementById("resultado");
+
+        if (respondidas < 4) {
+            resultado.textContent =
+                "Responda todas as perguntas antes de conferir o resultado.";
+            return;
+        }
+
+        resultado.textContent =
+            "Você acertou " + pontos + " de 4 perguntas! " +
+            (pontos === 4
+                ? "Parabéns! Excelente conhecimento!"
+                : "Continue aprendendo e compartilhando informações!");
+    }
+
+    function limparResultado() {
+        document.getElementById("resultado").textContent = "";
+    }
+</script>
+
+</body>
+</html>
