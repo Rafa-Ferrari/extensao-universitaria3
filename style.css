@@ -217,4 +217,91 @@ footer {
         width: calc(100% - 24px);
         margin: 18px auto;
     }
+}/* MENU LATERAL SOMENTE PARA CELULAR */
+
+.controle-menu {
+    display: none;
+}
+
+.botao-menu,
+.menu-lateral,
+.fundo-menu {
+    display: none;
+}
+
+@media (max-width: 768px) {
+
+    /* Esconde somente o menu horizontal no celular */
+    .menu-principal {
+        display: none;
+    }
+
+    /* Botão de abrir */
+    .botao-menu {
+        display: inline-block;
+        background-color: #713b91;
+        color: white;
+        font-size: 26px;
+        padding: 6px 15px;
+        margin: 12px;
+        border-radius: 8px;
+        cursor: pointer;
+    }
+
+    /* Painel lateral */
+    .menu-lateral {
+        display: block;
+        position: fixed;
+        top: 0;
+        left: -280px;
+        width: 260px;
+        max-width: 85%;
+        height: 100vh;
+        padding: 20px;
+        background-color: #713b91;
+        z-index: 1001;
+        transition: left 0.3s ease;
+        overflow-y: auto;
+    }
+
+    .menu-lateral h2 {
+        color: white;
+        margin: 35px 0 25px;
+    }
+
+    .menu-lateral a {
+        display: block;
+        color: white;
+        text-decoration: none;
+        padding: 13px 10px;
+        margin-bottom: 8px;
+        border-radius: 8px;
+    }
+
+    .menu-lateral a:hover {
+        background-color: #8c5ba8;
+    }
+
+    /* Botão de fechar */
+    .fechar-menu {
+        display: block;
+        color: white;
+        font-size: 32px;
+        text-align: right;
+        cursor: pointer;
+    }
+
+    /* Abrir o menu */
+    #controleMenu:checked ~ .menu-lateral {
+        left: 0;
+    }
+
+    /* Fundo escuro */
+    #controleMenu:checked ~ .fundo-menu {
+        display: block;
+        position: fixed;
+        inset: 0;
+        background-color: rgba(0, 0, 0, 0.4);
+        z-index: 1000;
+    }
 }
