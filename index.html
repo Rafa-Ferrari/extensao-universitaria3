@@ -1,140 +1,261 @@
 
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Prevenção | Vozes que Protegem</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<header>
-    <h1>Vozes que Protegem</h1>
-    <p>Informação, acolhimento e conscientização</p>
+    <!-- CABEÇALHO -->
 
-    <nav class="menu-principal">
-        <a href="index.html">Início</a>
-        <a href="violencia.html">Conheça a Violência</a>
-        <a href="direitos.html">Seus Direitos</a>
-        <a href="ajuda.html">Onde Buscar Ajuda</a>
-        <a href="prevencao.html">Prevenção</a>
-        <a href="sobre.html">Sobre o Projeto</a>
-        <a href="recursos.html">Recursos Educativos</a>
-    </nav>
-</header>
+    <header>
 
-<main class="pagina-violencia">
+        <h1>Vozes que Protegem</h1>
 
-    <section class="introducao">
-        <h2>Prevenção</h2>
+        <p>Informação, acolhimento e conscientização</p>
 
-        <p>
-            Prevenir a violência exige informação, educação,
-            respeito e participação de toda a sociedade.
-        </p>
-    </section>
+        <!-- MENU DO COMPUTADOR -->
 
-    <div class="grade-cartoes">
+        <nav class="menu-principal">
 
-        <article class="cartao">
-            <h3>Educação e Conscientização</h3>
-            <p>
-                Conversar sobre respeito, igualdade e direitos
-                ajuda a reconhecer comportamentos abusivos.
-            </p>
-        </article>
+            <a href="index.html">Início</a>
 
-        <article class="cartao">
-            <h3>Respeito nas Relações</h3>
-            <p>
-                Relacionamentos saudáveis respeitam limites,
-                escolhas, privacidade e autonomia.
-            </p>
-        </article>
+            <a href="violencia.html">Conheça a Violência</a>
 
-        <article class="cartao">
-            <h3>Diálogo nas Escolas</h3>
-            <p>
-                Ambientes educativos podem promover debates
-                e campanhas sobre prevenção e direitos humanos.
-            </p>
-        </article>
+            <a href="direitos.html">Seus Direitos</a>
 
-        <article class="cartao">
-            <h3>Rede de Apoio</h3>
-            <p>
-                Amigos, familiares, instituições e serviços
-                públicos podem formar uma rede de acolhimento.
-            </p>
-        </article>
+            <a href="ajuda.html">Onde Buscar Ajuda</a>
 
-        <article class="cartao">
-            <h3>Identificação de Sinais</h3>
-            <p>
-                Controle excessivo, ameaças, humilhações,
-                isolamento e intimidação podem indicar
-                uma relação abusiva.
-            </p>
-        </article>
+            <a href="prevencao.html">Prevenção</a>
 
-        <article class="cartao">
-            <h3>Acolhimento sem Julgamento</h3>
-            <p>
-                Ouvir, respeitar decisões e oferecer informações
-                confiáveis são atitudes importantes.
-            </p>
-        </article>
+            <a href="sobre.html">Sobre o Projeto</a>
 
-    </div>
+        </nav>
 
-    <section class="caixa">
-        <h2>Como ajudar alguém?</h2>
+    </header>
 
-        <ul>
-            <li>Escute com atenção e sem culpabilizar.</li>
-            <li>Respeite o tempo e as decisões da pessoa.</li>
-            <li>Compartilhe canais de ajuda confiáveis.</li>
-            <li>Evite atitudes que possam aumentar o risco.</li>
-            <li>Em emergência, ligue 190.</li>
-        </ul>
 
-        <a class="botao-link" href="ajuda.html">
-            Conheça os canais de ajuda
-        </a>
-    </section>
+    <!-- MENU LATERAL DO CELULAR -->
 
-</main>
+    <input
+        type="checkbox"
+        id="controleMenu"
+        class="controle-menu"
+    >
 
-<footer>
-    <p>Vozes que Protegem | Projeto de Extensão</p>
-</footer>
-
-</body>
-</html>
-<!-- MENU LATERAL PARA CELULAR -->
-
-<input type="checkbox" id="controleMenu" class="controle-menu">
-
-<label for="controleMenu" class="botao-menu">
-    ☰
-</label>
-
-<nav class="menu-lateral">
-
-    <label for="controleMenu" class="fechar-menu">
-        ×
+    <label
+        for="controleMenu"
+        class="botao-menu"
+        aria-label="Abrir menu"
+    >
+        ☰
     </label>
 
-    <h2>Vozes que Protegem</h2>
+    <nav class="menu-lateral" aria-label="Menu principal">
 
-    <a href="index.html">Início</a>
-    <a href="violencia.html">Conheça a Violência</a>
-    <a href="direitos.html">Seus Direitos</a>
-    <a href="ajuda.html">Onde Buscar Ajuda</a>
-    <a href="prevencao.html">Prevenção</a>
-    <a href="sobre.html">Sobre o Projeto</a>
+        <label
+            for="controleMenu"
+            class="fechar-menu"
+            aria-label="Fechar menu"
+        >
+            ×
+        </label>
 
-</nav>
+        <h2>Vozes que Protegem</h2>
 
-<label for="controleMenu" class="fundo-menu"></label>
+        <a href="index.html">Início</a>
+
+        <a href="violencia.html">Conheça a Violência</a>
+
+        <a href="direitos.html">Seus Direitos</a>
+
+        <a href="ajuda.html">Onde Buscar Ajuda</a>
+
+        <a href="prevencao.html">Prevenção</a>
+
+        <a href="sobre.html">Sobre o Projeto</a>
+
+    </nav>
+
+    <label
+        for="controleMenu"
+        class="fundo-menu"
+        aria-label="Fechar menu"
+    ></label>
+
+
+    <!-- CONTEÚDO PRINCIPAL -->
+
+    <main class="pagina-violencia">
+
+        <!-- INTRODUÇÃO -->
+
+        <section class="introducao">
+
+            <h2>Prevenção</h2>
+
+            <p>
+                Prevenir a violência exige informação, educação,
+                respeito e participação de toda a sociedade.
+            </p>
+
+        </section>
+
+
+        <!-- CARTÕES INFORMATIVOS -->
+
+        <div class="grade-cartoes">
+
+            <article class="cartao">
+
+                <h3>Educação e Conscientização</h3>
+
+                <p>
+                    Conversar sobre respeito, igualdade e direitos
+                    ajuda a reconhecer comportamentos abusivos.
+                </p>
+
+            </article>
+
+
+            <article class="cartao">
+
+                <h3>Respeito nas Relações</h3>
+
+                <p>
+                    Relacionamentos saudáveis respeitam limites,
+                    escolhas, privacidade e autonomia.
+                </p>
+
+            </article>
+
+
+            <article class="cartao">
+
+                <h3>Diálogo nas Escolas</h3>
+
+                <p>
+                    Ambientes educativos podem promover debates
+                    e campanhas sobre prevenção e direitos humanos.
+                </p>
+
+            </article>
+
+
+            <article class="cartao">
+
+                <h3>Rede de Apoio</h3>
+
+                <p>
+                    Amigos, familiares, instituições e serviços
+                    públicos podem formar uma rede de acolhimento.
+                </p>
+
+            </article>
+
+
+            <article class="cartao">
+
+                <h3>Identificação de Sinais</h3>
+
+                <p>
+                    Controle excessivo, ameaças, humilhações,
+                    isolamento e intimidação podem indicar
+                    uma relação abusiva.
+                </p>
+
+            </article>
+
+
+            <article class="cartao">
+
+                <h3>Acolhimento sem Julgamento</h3>
+
+                <p>
+                    Ouvir, respeitar decisões e oferecer informações
+                    confiáveis são atitudes importantes.
+                </p>
+
+            </article>
+
+        </div>
+
+
+        <!-- ORIENTAÇÕES -->
+
+        <section class="caixa">
+
+            <h2>Como ajudar alguém?</h2>
+
+            <ul>
+
+                <li>
+                    Escute com atenção e sem culpabilizar.
+                </li>
+
+                <li>
+                    Respeite o tempo e as decisões da pessoa.
+                </li>
+
+                <li>
+                    Compartilhe canais de ajuda confiáveis.
+                </li>
+
+                <li>
+                    Evite atitudes que possam aumentar o risco.
+                </li>
+
+                <li>
+                    Em emergência, ligue 190.
+                </li>
+
+            </ul>
+
+            <a class="botao-link" href="ajuda.html">
+                Conheça os canais de ajuda
+            </a>
+
+        </section>
+
+
+        <!-- MENSAGEM FINAL -->
+
+        <section class="aviso">
+
+            <h3>A informação também é uma forma de prevenção.</h3>
+
+            <p>
+                Conhecer os sinais de violência, promover o respeito
+                e divulgar informações confiáveis contribui para
+                uma sociedade mais segura e igualitária.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+
+    <footer>
+
+        <p>
+            Vozes que Protegem | Projeto de Extensão
+        </p>
+
+        <p>
+            Informação, acolhimento e conscientização.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
