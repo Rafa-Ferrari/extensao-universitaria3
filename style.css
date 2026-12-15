@@ -34,6 +34,8 @@ header p {
     margin: 0 0 18px;
 }
 
+/* MENU ORIGINAL PARA COMPUTADOR */
+
 .menu-principal {
     display: flex;
     justify-content: center;
@@ -54,6 +56,8 @@ header p {
 .menu-principal a:hover {
     background: #d8bce9;
 }
+
+/* CONTEÚDO */
 
 .conteudo,
 .pagina-violencia,
@@ -122,6 +126,8 @@ footer {
     margin-top: 40px;
 }
 
+/* RECURSOS E INTERAÇÕES EXISTENTES */
+
 .recursos section {
     background: white;
     padding: 25px;
@@ -163,6 +169,8 @@ footer {
     border: 2px solid #d8bce9;
 }
 
+/* ALTO CONTRASTE */
+
 .alto-contraste {
     background: #111 !important;
     color: white !important;
@@ -187,37 +195,7 @@ footer {
     color: black !important;
 }
 
-@media (max-width: 800px) {
-    .grade-cartoes {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-@media (max-width: 550px) {
-    header h1 {
-        font-size: 1.6rem;
-    }
-
-    .menu-principal {
-        flex-direction: column;
-        align-items: stretch;
-    }
-
-    .menu-principal a {
-        text-align: center;
-    }
-
-    .grade-cartoes {
-        grid-template-columns: 1fr;
-    }
-
-    .conteudo,
-    .pagina-violencia,
-    .recursos {
-        width: calc(100% - 24px);
-        margin: 18px auto;
-    }
-}/* MENU LATERAL SOMENTE PARA CELULAR */
+/* MENU LATERAL */
 
 .controle-menu {
     display: none;
@@ -229,37 +207,62 @@ footer {
     display: none;
 }
 
-@media (max-width: 768px) {
+/* TELAS MENORES */
 
-    /* Esconde somente o menu horizontal no celular */
+@media (max-width: 800px) {
+    .grade-cartoes {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* CELULAR */
+
+@media (max-width: 550px) {
+
+    header h1 {
+        font-size: 1.6rem;
+    }
+
+    /* Esconde o menu horizontal */
     .menu-principal {
         display: none;
     }
 
-    /* Botão de abrir */
+    /* ÍCONE FIXO NO TOPO */
     .botao-menu {
         display: inline-block;
-        background-color: #713b91;
+        position: fixed;
+        top: 12px;
+        left: 12px;
+        z-index: 1003;
+
+        background-color: var(--roxo);
         color: white;
         font-size: 26px;
-        padding: 6px 15px;
-        margin: 12px;
+
+        padding: 8px 14px;
+        margin: 0;
         border-radius: 8px;
+
         cursor: pointer;
+        box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
     }
 
-    /* Painel lateral */
+    /* MENU LATERAL */
     .menu-lateral {
         display: block;
         position: fixed;
         top: 0;
         left: -280px;
+
         width: 260px;
         max-width: 85%;
         height: 100vh;
+
         padding: 20px;
-        background-color: #713b91;
-        z-index: 1001;
+        background-color: var(--roxo);
+
+        z-index: 1004;
         transition: left 0.3s ease;
         overflow-y: auto;
     }
@@ -273,6 +276,7 @@ footer {
         display: block;
         color: white;
         text-decoration: none;
+
         padding: 13px 10px;
         margin-bottom: 8px;
         border-radius: 8px;
@@ -282,7 +286,7 @@ footer {
         background-color: #8c5ba8;
     }
 
-    /* Botão de fechar */
+    /* FECHAR MENU */
     .fechar-menu {
         display: block;
         color: white;
@@ -291,17 +295,30 @@ footer {
         cursor: pointer;
     }
 
-    /* Abrir o menu */
+    /* ABRIR MENU */
     #controleMenu:checked ~ .menu-lateral {
         left: 0;
     }
 
-    /* Fundo escuro */
+    /* FUNDO ESCURO */
     #controleMenu:checked ~ .fundo-menu {
         display: block;
         position: fixed;
         inset: 0;
+
         background-color: rgba(0, 0, 0, 0.4);
-        z-index: 1000;
+        z-index: 1002;
+    }
+
+    /* CARTÕES */
+    .grade-cartoes {
+        grid-template-columns: 1fr;
+    }
+
+    .conteudo,
+    .pagina-violencia,
+    .recursos {
+        width: calc(100% - 24px);
+        margin: 18px auto;
     }
 }
