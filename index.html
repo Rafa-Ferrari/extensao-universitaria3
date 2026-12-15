@@ -9,6 +9,123 @@
     <title>Prevenção | Vozes que Protegem</title>
 
     <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* MENU FIXO PARA CELULAR */
+
+        .controle-menu {
+            display: none;
+        }
+
+        .botao-menu,
+        .menu-lateral,
+        .fundo-menu {
+            display: none;
+        }
+
+        @media screen and (max-width: 550px) {
+
+            .menu-principal {
+                display: none !important;
+            }
+
+            .botao-menu {
+                display: flex !important;
+                position: fixed !important;
+                top: 12px !important;
+                left: 12px !important;
+
+                width: 48px;
+                height: 44px;
+
+                align-items: center;
+                justify-content: center;
+
+                background-color: #713b91;
+                color: white;
+
+                font-size: 28px;
+                font-weight: bold;
+
+                border-radius: 8px;
+                cursor: pointer;
+
+                z-index: 99999 !important;
+                box-shadow: 0 3px 8px rgba(0,0,0,0.20);
+            }
+
+            .menu-lateral {
+                display: block !important;
+
+                position: fixed !important;
+                top: 0;
+                left: -290px;
+
+                width: 260px;
+                max-width: 85%;
+                height: 100vh;
+                height: 100dvh;
+
+                padding: 20px;
+                box-sizing: border-box;
+
+                background-color: #713b91;
+
+                z-index: 100001 !important;
+                overflow-y: auto;
+
+                transition: left 0.3s ease;
+            }
+
+            .menu-lateral h2 {
+                color: white;
+                margin-top: 45px;
+                margin-bottom: 25px;
+            }
+
+            .menu-lateral a {
+                display: block;
+                color: white;
+                text-decoration: none;
+
+                padding: 13px 10px;
+                margin-bottom: 8px;
+
+                border-radius: 8px;
+            }
+
+            .menu-lateral a:hover {
+                background-color: #8c5ba8;
+            }
+
+            .fechar-menu {
+                display: block;
+                color: white;
+                font-size: 32px;
+                text-align: right;
+                cursor: pointer;
+            }
+
+            .fundo-menu {
+                display: none;
+
+                position: fixed !important;
+                inset: 0;
+
+                background-color: rgba(0,0,0,0.45);
+
+                z-index: 100000 !important;
+            }
+
+            #controleMenu:checked ~ .menu-lateral {
+                left: 0;
+            }
+
+            #controleMenu:checked ~ .fundo-menu {
+                display: block !important;
+            }
+        }
+    </style>
 </head>
 
 <body>
@@ -21,7 +138,7 @@
 
         <p>Informação, acolhimento e conscientização</p>
 
-        <!-- MENU DO COMPUTADOR -->
+        <!-- MENU PARA COMPUTADOR -->
 
         <nav class="menu-principal">
 
@@ -42,7 +159,7 @@
     </header>
 
 
-    <!-- MENU LATERAL DO CELULAR -->
+    <!-- MENU LATERAL PARA CELULAR -->
 
     <input
         type="checkbox"
@@ -58,7 +175,7 @@
         ☰
     </label>
 
-    <nav class="menu-lateral" aria-label="Menu principal">
+    <nav class="menu-lateral" aria-label="Índice de navegação">
 
         <label
             for="controleMenu"
@@ -95,8 +212,6 @@
 
     <main class="pagina-violencia">
 
-        <!-- INTRODUÇÃO -->
-
         <section class="introducao">
 
             <h2>Prevenção</h2>
@@ -109,11 +224,11 @@
         </section>
 
 
-        <!-- CARTÕES INFORMATIVOS -->
+        <!-- CARTÕES -->
 
         <div class="grade-cartoes">
 
-            <article class="cartao">
+            <div class="cartao">
 
                 <h3>Educação e Conscientização</h3>
 
@@ -122,10 +237,10 @@
                     ajuda a reconhecer comportamentos abusivos.
                 </p>
 
-            </article>
+            </div>
 
 
-            <article class="cartao">
+            <div class="cartao">
 
                 <h3>Respeito nas Relações</h3>
 
@@ -134,10 +249,10 @@
                     escolhas, privacidade e autonomia.
                 </p>
 
-            </article>
+            </div>
 
 
-            <article class="cartao">
+            <div class="cartao">
 
                 <h3>Diálogo nas Escolas</h3>
 
@@ -146,10 +261,10 @@
                     e campanhas sobre prevenção e direitos humanos.
                 </p>
 
-            </article>
+            </div>
 
 
-            <article class="cartao">
+            <div class="cartao">
 
                 <h3>Rede de Apoio</h3>
 
@@ -158,10 +273,10 @@
                     públicos podem formar uma rede de acolhimento.
                 </p>
 
-            </article>
+            </div>
 
 
-            <article class="cartao">
+            <div class="cartao">
 
                 <h3>Identificação de Sinais</h3>
 
@@ -171,10 +286,10 @@
                     uma relação abusiva.
                 </p>
 
-            </article>
+            </div>
 
 
-            <article class="cartao">
+            <div class="cartao">
 
                 <h3>Acolhimento sem Julgamento</h3>
 
@@ -183,12 +298,12 @@
                     confiáveis são atitudes importantes.
                 </p>
 
-            </article>
+            </div>
 
         </div>
 
 
-        <!-- ORIENTAÇÕES -->
+        <!-- COMO AJUDAR -->
 
         <section class="caixa">
 
@@ -225,11 +340,13 @@
         </section>
 
 
-        <!-- MENSAGEM FINAL -->
+        <!-- AVISO FINAL -->
 
         <section class="aviso">
 
-            <h3>A informação também é uma forma de prevenção.</h3>
+            <h3>
+                A informação também é uma forma de prevenção.
+            </h3>
 
             <p>
                 Conhecer os sinais de violência, promover o respeito
