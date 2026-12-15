@@ -457,3 +457,59 @@ footer {
     }
 
 }
+
+@media screen and (max-width: 550px) {
+
+    .botao-menu {
+        display: flex !important;
+        position: fixed !important;
+        top: 10px !important;
+        left: 10px !important;
+        z-index: 99999 !important;
+        width: 48px;
+        height: 44px;
+        align-items: center;
+        justify-content: center;
+        background: #713b91;
+        color: white;
+        font-size: 28px;
+        border-radius: 8px;
+        cursor: pointer;
+    }
+
+    .menu-lateral {
+        display: block !important;
+        position: fixed !important;
+        top: 0 !important;
+        left: -290px;
+        width: 260px;
+        height: 100vh;
+        height: 100dvh;
+        padding: 20px;
+        box-sizing: border-box;
+        background: #713b91;
+        z-index: 100001 !important;
+        overflow-y: auto;
+        transition: left 0.3s ease;
+    }
+
+    #controleMenu:checked ~ .menu-lateral {
+        left: 0;
+    }
+
+    .fundo-menu {
+        display: none;
+        position: fixed !important;
+        inset: 0;
+        background: rgba(0,0,0,0.45);
+        z-index: 100000 !important;
+    }
+
+    #controleMenu:checked ~ .fundo-menu {
+        display: block !important;
+    }
+
+    .menu-principal {
+        display: none !important;
+    }
+}
