@@ -1,141 +1,200 @@
 
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Seus Direitos | Vozes que Protegem</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<header>
-    <h1>Vozes que Protegem</h1>
-    <p>Informação, acolhimento e conscientização</p>
+    <!-- MENU LATERAL PARA CELULAR -->
 
-    <nav class="menu-principal">
+    <input type="checkbox" id="controleMenu" class="controle-menu">
+
+    <label for="controleMenu" class="botao-menu">
+        ☰
+    </label>
+
+    <nav class="menu-lateral">
+
+        <label for="controleMenu" class="fechar-menu">
+            ×
+        </label>
+
+        <h2>Vozes que Protegem</h2>
+
         <a href="index.html">Início</a>
         <a href="violencia.html">Conheça a Violência</a>
         <a href="direitos.html">Seus Direitos</a>
         <a href="ajuda.html">Onde Buscar Ajuda</a>
         <a href="prevencao.html">Prevenção</a>
         <a href="sobre.html">Sobre o Projeto</a>
-        <a href="recursos.html">Recursos Educativos</a>
+
     </nav>
-</header>
 
-<main class="pagina-violencia">
+    <label for="controleMenu" class="fundo-menu"></label>
 
-    <section class="introducao">
-        <h2>Seus Direitos</h2>
 
-        <p>
-            Toda mulher tem direito a viver sem violência,
-            com dignidade, respeito, liberdade e segurança.
-        </p>
-    </section>
+    <!-- CABEÇALHO -->
 
-    <div class="grade-cartoes">
+    <header>
 
-        <article class="cartao">
-            <h3>Proteção</h3>
+        <h1>Vozes que Protegem</h1>
+
+        <p>Informação, acolhimento e conscientização</p>
+
+        <nav class="menu-principal">
+
+            <a href="index.html">Início</a>
+            <a href="violencia.html">Conheça a Violência</a>
+            <a href="direitos.html">Seus Direitos</a>
+            <a href="ajuda.html">Onde Buscar Ajuda</a>
+            <a href="prevencao.html">Prevenção</a>
+            <a href="sobre.html">Sobre o Projeto</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- CONTEÚDO PRINCIPAL -->
+
+    <main class="pagina-violencia">
+
+        <!-- INTRODUÇÃO -->
+
+        <section class="introducao">
+
+            <h2>Seus Direitos</h2>
+
             <p>
-                Direito a atendimento e proteção da rede
-                de serviços públicos.
+                Toda mulher tem direito a viver sem violência,
+                com dignidade, respeito, liberdade e segurança.
             </p>
-        </article>
 
-        <article class="cartao">
-            <h3>Medidas Protetivas</h3>
+        </section>
+
+
+        <!-- CARTÕES INFORMATIVOS -->
+
+        <div class="grade-cartoes">
+
+            <article class="cartao">
+
+                <h3>Proteção</h3>
+
+                <p>
+                    Direito a atendimento e proteção da rede
+                    de serviços públicos.
+                </p>
+
+            </article>
+
+
+            <article class="cartao">
+
+                <h3>Medidas Protetivas</h3>
+
+                <p>
+                    A Justiça pode determinar medidas para proteger
+                    a mulher, como afastamento do agressor
+                    e proibição de contato.
+                </p>
+
+            </article>
+
+
+            <article class="cartao">
+
+                <h3>Atendimento de Saúde</h3>
+
+                <p>
+                    Direito a buscar atendimento nos serviços
+                    de saúde e receber acolhimento.
+                </p>
+
+            </article>
+
+
+            <article class="cartao">
+
+                <h3>Dignidade e Respeito</h3>
+
+                <p>
+                    Direito a ser acolhida sem discriminação,
+                    julgamento ou culpabilização.
+                </p>
+
+            </article>
+
+
+            <article class="cartao">
+
+                <h3>Orientação Jurídica</h3>
+
+                <p>
+                    A Defensoria Pública pode oferecer orientação
+                    e assistência jurídica conforme os critérios
+                    de atendimento.
+                </p>
+
+            </article>
+
+
+            <article class="cartao">
+
+                <h3>Informação</h3>
+
+                <p>
+                    Direito a receber informações sobre serviços
+                    disponíveis e caminhos para buscar proteção.
+                </p>
+
+            </article>
+
+        </div>
+
+
+        <!-- QUADRO MAIOR COM ESPAÇAMENTO -->
+
+        <section class="caixa" style="margin-top: 40px !important;">
+
+            <h2>Lei Maria da Penha</h2>
+
             <p>
-                A Justiça pode determinar medidas para proteger
-                a mulher, como afastamento do agressor
-                e proibição de contato.
+                A Lei nº 11.340/2006 cria mecanismos para prevenir
+                e coibir a violência doméstica e familiar contra
+                a mulher.
             </p>
-        </article>
 
-        <article class="cartao">
-            <h3>Atendimento de Saúde</h3>
-            <p>
-                Direito a buscar atendimento nos serviços
-                de saúde e receber acolhimento.
-            </p>
-        </article>
+            <a class="botao-link"
+               href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm"
+               target="_blank"
+               rel="noopener noreferrer">
 
-        <article class="cartao">
-            <h3>Dignidade e Respeito</h3>
-            <p>
-                Direito a ser acolhida sem discriminação,
-                julgamento ou culpabilização.
-            </p>
-        </article>
+                Consultar a Lei Maria da Penha
 
-        <article class="cartao">
-            <h3>Orientação Jurídica</h3>
-            <p>
-                A Defensoria Pública pode oferecer orientação
-                e assistência jurídica conforme os critérios
-                de atendimento.
-            </p>
-        </article>
+            </a>
 
-        <article class="cartao">
-            <h3>Informação</h3>
-            <p>
-                Direito a receber informações sobre serviços
-                disponíveis e caminhos para buscar proteção.
-            </p>
-        </article>
+        </section>
 
-    </div>
+    </main>
 
-    <section class="caixa">
-        <h2>Lei Maria da Penha</h2>
 
-        <p>
-            A Lei nº 11.340/2006 cria mecanismos para prevenir
-            e coibir a violência doméstica e familiar contra
-            a mulher.
-        </p>
+    <!-- RODAPÉ -->
 
-        <a class="botao-link"
-           href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm"
-           target="_blank"
-           rel="noopener noreferrer">
-            Consultar a Lei Maria da Penha
-        </a>
-    </section>
+    <footer>
 
-</main>
+        <p>Vozes que Protegem | Projeto de Extensão</p>
 
-<footer>
-    <p>Vozes que Protegem | Projeto de Extensão</p>
-</footer>
+    </footer>
 
 </body>
-</html><!-- MENU LATERAL PARA CELULAR -->
 
-<input type="checkbox" id="controleMenu" class="controle-menu">
-
-<label for="controleMenu" class="botao-menu">
-    ☰
-</label>
-
-<nav class="menu-lateral">
-
-    <label for="controleMenu" class="fechar-menu">
-        ×
-    </label>
-
-    <h2>Vozes que Protegem</h2>
-
-    <a href="index.html">Início</a>
-    <a href="violencia.html">Conheça a Violência</a>
-    <a href="direitos.html">Seus Direitos</a>
-    <a href="ajuda.html">Onde Buscar Ajuda</a>
-    <a href="prevencao.html">Prevenção</a>
-    <a href="sobre.html">Sobre o Projeto</a>
-
-</nav>
-
-<label for="controleMenu" class="fundo-menu"></label>
+</html>
