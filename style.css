@@ -513,3 +513,41 @@ footer {
         display: none !important;
     }
 }
+/* CORREÇÃO DO VISUAL DAS PÁGINAS */
+
+body {
+    background-color: #f8f3fc !important;
+    color: #40334a !important;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: #713b91;
+    color: #ffffff;
+}
+
+.introducao,
+.caixa,
+.cartao,
+.aviso {
+    background-color: #ffffff !important;
+    color: #40334a !important;
+}
+
+.introducao p,
+.cartao p,
+.caixa p,
+.caixa li,
+.aviso p {
+    color: #40334a !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+.cartao h3,
+.introducao h2,
+.caixa h2,
+.aviso h3 {
+    color: #713b91;
+}
+
