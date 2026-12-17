@@ -6,193 +6,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Prevenção | Vozes que Protegem</title>
+    <title>Início | Vozes que Protegem</title>
 
     <link rel="stylesheet" href="style.css">
-
-    <style>
-        /* MENU FIXO PARA CELULAR */
-
-        .controle-menu {
-            display: none;
-        }
-
-        .botao-menu,
-        .menu-lateral,
-        .fundo-menu {
-            display: none;
-        }
-
-        @media screen and (max-width: 550px) {
-
-            .menu-principal {
-                display: none !important;
-            }
-
-            .botao-menu {
-                display: flex !important;
-                position: fixed !important;
-                top: 12px !important;
-                left: 12px !important;
-
-                width: 48px;
-                height: 44px;
-
-                align-items: center;
-                justify-content: center;
-
-                background-color: #713b91;
-                color: white;
-
-                font-size: 28px;
-                font-weight: bold;
-
-                border-radius: 8px;
-                cursor: pointer;
-
-                z-index: 99999 !important;
-                box-shadow: 0 3px 8px rgba(0,0,0,0.20);
-            }
-
-            .menu-lateral {
-                display: block !important;
-
-                position: fixed !important;
-                top: 0;
-                left: -290px;
-
-                width: 260px;
-                max-width: 85%;
-                height: 100vh;
-                height: 100dvh;
-
-                padding: 20px;
-                box-sizing: border-box;
-
-                background-color: #713b91;
-
-                z-index: 100001 !important;
-                overflow-y: auto;
-
-                transition: left 0.3s ease;
-            }
-
-            .menu-lateral h2 {
-                color: white;
-                margin-top: 45px;
-                margin-bottom: 25px;
-            }
-
-            .menu-lateral a {
-                display: block;
-                color: white;
-                text-decoration: none;
-
-                padding: 13px 10px;
-                margin-bottom: 8px;
-
-                border-radius: 8px;
-            }
-
-            .menu-lateral a:hover {
-                background-color: #8c5ba8;
-            }
-
-            .fechar-menu {
-                display: block;
-                color: white;
-                font-size: 32px;
-                text-align: right;
-                cursor: pointer;
-            }
-
-            .fundo-menu {
-                display: none;
-
-                position: fixed !important;
-                inset: 0;
-
-                background-color: rgba(0,0,0,0.45);
-
-                z-index: 100000 !important;
-            }
-
-            #controleMenu:checked ~ .menu-lateral {
-                left: 0;
-            }
-
-            #controleMenu:checked ~ .fundo-menu {
-                display: block !important;
-            }
-        }
-    </style>
 </head>
 
 <body>
 
-<body>
-
-    <!-- ÍNDICE FIXO NO TOPO DO CELULAR -->
-
-    <input type="checkbox" id="controleMenu" class="controle-menu">
-
-    <label for="controleMenu" class="botao-menu">
-        ☰
-    </label>
-
-    <nav class="menu-lateral">
-
-        <label for="controleMenu" class="fechar-menu">
-            ×
-        </label>
-
-        <h2>Vozes que Protegem</h2>
-
-        <a href="index.html">Início</a>
-        <a href="violencia.html">Conheça a Violência</a>
-        <a href="direitos.html">Seus Direitos</a>
-        <a href="ajuda.html">Onde Buscar Ajuda</a>
-        <a href="prevencao.html">Prevenção</a>
-        <a href="sobre.html">Sobre o Projeto</a>
-
-    </nav>
-
-    <label for="controleMenu" class="fundo-menu"></label>
-
-    <!-- CABEÇALHO -->
-
-    <header>
-
-    <!-- CABEÇALHO -->
-
-    <header>
-
-        <h1>Vozes que Protegem</h1>
-
-        <p>Informação, acolhimento e conscientização</p>
-
-        <!-- MENU PARA COMPUTADOR -->
-
-        <nav class="menu-principal">
-
-            <a href="index.html">Início</a>
-
-            <a href="violencia.html">Conheça a Violência</a>
-
-            <a href="direitos.html">Seus Direitos</a>
-
-            <a href="ajuda.html">Onde Buscar Ajuda</a>
-
-            <a href="prevencao.html">Prevenção</a>
-
-            <a href="sobre.html">Sobre o Projeto</a>
-
-        </nav>
-
-    </header>
-
-
-    <!-- MENU LATERAL PARA CELULAR -->
+    <!-- ÍNDICE LATERAL PARA CELULAR -->
 
     <input
         type="checkbox"
@@ -221,15 +42,10 @@
         <h2>Vozes que Protegem</h2>
 
         <a href="index.html">Início</a>
-
         <a href="violencia.html">Conheça a Violência</a>
-
         <a href="direitos.html">Seus Direitos</a>
-
         <a href="ajuda.html">Onde Buscar Ajuda</a>
-
         <a href="prevencao.html">Prevenção</a>
-
         <a href="sobre.html">Sobre o Projeto</a>
 
     </nav>
@@ -241,130 +57,188 @@
     ></label>
 
 
+    <!-- CABEÇALHO -->
+
+    <header>
+
+        <h1>Vozes que Protegem</h1>
+
+        <p>Informação, acolhimento e conscientização</p>
+
+        <!-- MENU PARA COMPUTADOR -->
+
+        <nav class="menu-principal">
+
+            <a href="index.html">Início</a>
+            <a href="violencia.html">Conheça a Violência</a>
+            <a href="direitos.html">Seus Direitos</a>
+            <a href="ajuda.html">Onde Buscar Ajuda</a>
+            <a href="prevencao.html">Prevenção</a>
+            <a href="sobre.html">Sobre o Projeto</a>
+
+        </nav>
+
+    </header>
+
+
     <!-- CONTEÚDO PRINCIPAL -->
 
-    <main class="pagina-violencia">
+    <main class="conteudo">
+
+        <!-- APRESENTAÇÃO -->
 
         <section class="introducao">
 
-            <h2>Prevenção</h2>
+            <h2>Bem-vindo ao Vozes que Protegem</h2>
 
             <p>
-                Prevenir a violência exige informação, educação,
-                respeito e participação de toda a sociedade.
+                Este site é um espaço de informação, conscientização
+                e orientação sobre a violência doméstica.
+            </p>
+
+            <p>
+                Nosso objetivo é divulgar informações sobre os tipos
+                de violência, os direitos das vítimas, os canais de
+                atendimento e as formas de prevenção.
+            </p>
+
+            <p>
+                Acreditamos que o acesso à informação é essencial
+                para fortalecer a proteção, o respeito e a igualdade.
             </p>
 
         </section>
 
 
-        <!-- CARTÕES -->
+        <!-- CARTÕES INFORMATIVOS -->
 
-        <div class="grade-cartoes">
+        <section>
 
-            <div class="cartao">
+            <h2>Conheça nosso conteúdo</h2>
 
-                <h3>Educação e Conscientização</h3>
+            <div class="grade-cartoes">
 
-                <p>
-                    Conversar sobre respeito, igualdade e direitos
-                    ajuda a reconhecer comportamentos abusivos.
-                </p>
+                <article class="cartao">
+
+                    <h3>Conheça a Violência</h3>
+
+                    <p>
+                        Entenda o que é violência doméstica,
+                        conheça suas diferentes formas e aprenda
+                        a identificar sinais de abuso.
+                    </p>
+
+                    <a class="botao-link" href="violencia.html">
+                        Saiba mais
+                    </a>
+
+                </article>
+
+
+                <article class="cartao">
+
+                    <h3>Seus Direitos</h3>
+
+                    <p>
+                        Conheça os direitos garantidos às mulheres
+                        e as medidas de proteção disponíveis.
+                    </p>
+
+                    <a class="botao-link" href="direitos.html">
+                        Conheça seus direitos
+                    </a>
+
+                </article>
+
+
+                <article class="cartao">
+
+                    <h3>Onde Buscar Ajuda</h3>
+
+                    <p>
+                        Encontre informações sobre serviços,
+                        instituições e canais de atendimento
+                        para situações de violência.
+                    </p>
+
+                    <a class="botao-link" href="ajuda.html">
+                        Encontrar ajuda
+                    </a>
+
+                </article>
+
+
+                <article class="cartao">
+
+                    <h3>Prevenção</h3>
+
+                    <p>
+                        Aprenda sobre respeito, conscientização,
+                        identificação de comportamentos abusivos
+                        e prevenção da violência.
+                    </p>
+
+                    <a class="botao-link" href="prevencao.html">
+                        Ver orientações
+                    </a>
+
+                </article>
+
+
+                <article class="cartao">
+
+                    <h3>Informação e Acolhimento</h3>
+
+                    <p>
+                        A informação pode ajudar a reconhecer
+                        situações de violência e buscar apoio
+                        de maneira segura.
+                    </p>
+
+                    <a class="botao-link" href="ajuda.html">
+                        Buscar orientação
+                    </a>
+
+                </article>
+
+
+                <article class="cartao">
+
+                    <h3>Sobre o Projeto</h3>
+
+                    <p>
+                        Conheça a proposta, os objetivos e a
+                        importância do projeto Vozes que Protegem.
+                    </p>
+
+                    <a class="botao-link" href="sobre.html">
+                        Conhecer o projeto
+                    </a>
+
+                </article>
 
             </div>
 
-
-            <div class="cartao">
-
-                <h3>Respeito nas Relações</h3>
-
-                <p>
-                    Relacionamentos saudáveis respeitam limites,
-                    escolhas, privacidade e autonomia.
-                </p>
-
-            </div>
+        </section>
 
 
-            <div class="cartao">
-
-                <h3>Diálogo nas Escolas</h3>
-
-                <p>
-                    Ambientes educativos podem promover debates
-                    e campanhas sobre prevenção e direitos humanos.
-                </p>
-
-            </div>
-
-
-            <div class="cartao">
-
-                <h3>Rede de Apoio</h3>
-
-                <p>
-                    Amigos, familiares, instituições e serviços
-                    públicos podem formar uma rede de acolhimento.
-                </p>
-
-            </div>
-
-
-            <div class="cartao">
-
-                <h3>Identificação de Sinais</h3>
-
-                <p>
-                    Controle excessivo, ameaças, humilhações,
-                    isolamento e intimidação podem indicar
-                    uma relação abusiva.
-                </p>
-
-            </div>
-
-
-            <div class="cartao">
-
-                <h3>Acolhimento sem Julgamento</h3>
-
-                <p>
-                    Ouvir, respeitar decisões e oferecer informações
-                    confiáveis são atitudes importantes.
-                </p>
-
-            </div>
-
-        </div>
-
-
-        <!-- COMO AJUDAR -->
+        <!-- MENSAGEM DE CONSCIENTIZAÇÃO -->
 
         <section class="caixa">
 
-            <h2>Como ajudar alguém?</h2>
+            <h2>Você não está sozinha!</h2>
 
-            <ul>
+            <p>
+                Nenhuma forma de violência deve ser considerada
+                normal. Toda pessoa merece viver com dignidade,
+                segurança, liberdade e respeito.
+            </p>
 
-                <li>
-                    Escute com atenção e sem culpabilizar.
-                </li>
-
-                <li>
-                    Respeite o tempo e as decisões da pessoa.
-                </li>
-
-                <li>
-                    Compartilhe canais de ajuda confiáveis.
-                </li>
-
-                <li>
-                    Evite atitudes que possam aumentar o risco.
-                </li>
-
-                <li>
-                    Em emergência, ligue 190.
-                </li>
-
-            </ul>
+            <p>
+                Se você ou alguém que conhece estiver passando
+                por uma situação de violência, procure uma rede
+                de apoio ou um serviço especializado.
+            </p>
 
             <a class="botao-link" href="ajuda.html">
                 Conheça os canais de ajuda
@@ -373,18 +247,16 @@
         </section>
 
 
-        <!-- AVISO FINAL -->
+        <!-- AVISO -->
 
         <section class="aviso">
 
-            <h3>
-                A informação também é uma forma de prevenção.
-            </h3>
+            <h3>Informação também é proteção.</h3>
 
             <p>
-                Conhecer os sinais de violência, promover o respeito
-                e divulgar informações confiáveis contribui para
-                uma sociedade mais segura e igualitária.
+                Compartilhar conhecimento, promover o respeito
+                e combater a violência são atitudes importantes
+                para construir uma sociedade mais justa e segura.
             </p>
 
         </section>
@@ -396,13 +268,9 @@
 
     <footer>
 
-        <p>
-            Vozes que Protegem | Projeto de Extensão
-        </p>
+        <p>Vozes que Protegem | Projeto de Extensão</p>
 
-        <p>
-            Informação, acolhimento e conscientização.
-        </p>
+        <p>Informação, acolhimento e conscientização.</p>
 
     </footer>
 
