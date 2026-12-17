@@ -414,3 +414,8 @@ footer p {
     }
 
 }
+/* Espaçamento entre os cartões e o quadro maior */
+.conteudo > .caixa {
+    margin-top: 25px;
+}
+
