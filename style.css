@@ -23,6 +23,7 @@ body {
     line-height: 1.6;
 }
 
+
 /* =====================================
    CABEÇALHO
 ===================================== */
@@ -42,6 +43,7 @@ header p {
     margin: 0 0 18px;
     color: white;
 }
+
 
 /* =====================================
    MENU PRINCIPAL - COMPUTADOR
@@ -67,6 +69,7 @@ header p {
 .menu-principal a:hover {
     background-color: #d8bce9;
 }
+
 
 /* =====================================
    CONTEÚDO DAS PÁGINAS
@@ -106,15 +109,35 @@ h3 {
     color: var(--texto);
 }
 
+
+/* =====================================
+   CARTÕES
+===================================== */
+
 .grade-cartoes {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 18px;
+
+    /* Espaço depois dos cartões */
+    margin-bottom: 40px !important;
 }
 
 .cartao h3 {
     margin-top: 0;
 }
+
+
+/* =====================================
+   QUADROS MAIORES
+===================================== */
+
+main .caixa {
+    display: block;
+    margin-top: 40px !important;
+    margin-bottom: 25px;
+}
+
 
 /* =====================================
    BOTÕES
@@ -137,6 +160,7 @@ a {
     color: var(--roxo);
 }
 
+
 /* =====================================
    AVISOS
 ===================================== */
@@ -154,6 +178,7 @@ a {
     color: var(--texto);
 }
 
+
 /* =====================================
    RODAPÉ
 ===================================== */
@@ -169,6 +194,7 @@ footer {
 footer p {
     color: white;
 }
+
 
 /* =====================================
    RECURSOS E INTERAÇÕES
@@ -215,6 +241,7 @@ footer p {
     border: 2px solid #d8bce9;
 }
 
+
 /* =====================================
    ALTO CONTRASTE
 ===================================== */
@@ -243,6 +270,7 @@ footer p {
     color: black !important;
 }
 
+
 /* =====================================
    MENU LATERAL
 ===================================== */
@@ -257,6 +285,7 @@ footer p {
     display: none;
 }
 
+
 /* =====================================
    TABLETS
 ===================================== */
@@ -268,6 +297,7 @@ footer p {
     }
 
 }
+
 
 /* =====================================
    CELULARES
@@ -414,8 +444,3 @@ footer p {
     }
 
 }
-/* Espaçamento entre os cartões e o quadro maior */
-.conteudo > .caixa {
-    margin-top: 25px;
-}
-
