@@ -1,4 +1,8 @@
 
+/* =====================================
+   CONFIGURAÇÕES GERAIS
+===================================== */
+
 * {
     box-sizing: border-box;
 }
@@ -14,13 +18,17 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background: var(--fundo);
+    background-color: var(--fundo) !important;
     color: var(--texto);
     line-height: 1.6;
 }
 
+/* =====================================
+   CABEÇALHO
+===================================== */
+
 header {
-    background: var(--roxo);
+    background-color: var(--roxo);
     color: white;
     text-align: center;
     padding: 25px 16px 20px;
@@ -32,9 +40,12 @@ header h1 {
 
 header p {
     margin: 0 0 18px;
+    color: white;
 }
 
-/* MENU ORIGINAL PARA COMPUTADOR */
+/* =====================================
+   MENU PRINCIPAL - COMPUTADOR
+===================================== */
 
 .menu-principal {
     display: flex;
@@ -46,7 +57,7 @@ header p {
 
 .menu-principal a {
     color: var(--roxo);
-    background: var(--lilas);
+    background-color: var(--lilas);
     text-decoration: none;
     padding: 9px 14px;
     border-radius: 12px;
@@ -54,22 +65,26 @@ header p {
 }
 
 .menu-principal a:hover {
-    background: #d8bce9;
+    background-color: #d8bce9;
 }
 
-/* CONTEÚDO */
+/* =====================================
+   CONTEÚDO DAS PÁGINAS
+===================================== */
 
 .conteudo,
 .pagina-violencia,
 .recursos {
     width: min(1000px, calc(100% - 32px));
     margin: 30px auto;
+    background: transparent;
 }
 
 .introducao,
 .caixa,
 .cartao {
-    background: white;
+    background-color: white;
+    color: var(--texto);
     border-radius: 15px;
     padding: 22px;
     box-shadow: 0 3px 12px rgba(80, 40, 100, 0.07);
@@ -79,8 +94,16 @@ header p {
     margin-bottom: 24px;
 }
 
-h2, h3 {
+h2,
+h3 {
     color: var(--roxo);
+}
+
+.introducao p,
+.cartao p,
+.caixa p,
+.caixa li {
+    color: var(--texto);
 }
 
 .grade-cartoes {
@@ -93,10 +116,14 @@ h2, h3 {
     margin-top: 0;
 }
 
+/* =====================================
+   BOTÕES
+===================================== */
+
 .botao,
 .botao-link {
     display: inline-block;
-    background: var(--lilas);
+    background-color: var(--lilas);
     color: var(--roxo);
     border: 1px solid #d3b9e3;
     border-radius: 12px;
@@ -110,26 +137,45 @@ a {
     color: var(--roxo);
 }
 
+/* =====================================
+   AVISOS
+===================================== */
+
 .aviso {
-    background: #f8f3fc;
+    background-color: var(--lilas);
+    color: var(--texto);
     border-left: 5px solid var(--roxo);
     padding: 15px;
     border-radius: 8px;
     margin: 18px 0;
 }
 
+.aviso p {
+    color: var(--texto);
+}
+
+/* =====================================
+   RODAPÉ
+===================================== */
+
 footer {
-    background: var(--roxo);
+    background-color: var(--roxo);
     color: white;
     text-align: center;
     padding: 20px;
     margin-top: 40px;
 }
 
-/* RECURSOS E INTERAÇÕES EXISTENTES */
+footer p {
+    color: white;
+}
+
+/* =====================================
+   RECURSOS E INTERAÇÕES
+===================================== */
 
 .recursos section {
-    background: white;
+    background-color: white;
     padding: 25px;
     margin-bottom: 25px;
     border-radius: 15px;
@@ -137,7 +183,7 @@ footer {
 }
 
 .recursos button {
-    background: var(--lilas);
+    background-color: var(--lilas);
     color: var(--roxo);
     border: 1px solid #d3b9e3;
     padding: 10px 16px;
@@ -154,7 +200,7 @@ footer {
 .resposta {
     display: none;
     padding: 10px;
-    background: var(--fundo);
+    background-color: var(--fundo);
     border-radius: 10px;
 }
 
@@ -165,14 +211,16 @@ footer {
 }
 
 .acessibilidade {
-    background: var(--fundo) !important;
+    background-color: var(--fundo) !important;
     border: 2px solid #d8bce9;
 }
 
-/* ALTO CONTRASTE */
+/* =====================================
+   ALTO CONTRASTE
+===================================== */
 
 .alto-contraste {
-    background: #111 !important;
+    background-color: #111 !important;
     color: white !important;
 }
 
@@ -180,7 +228,7 @@ footer {
 .alto-contraste .cartao,
 .alto-contraste .caixa,
 .alto-contraste .resposta {
-    background: #222 !important;
+    background-color: #222 !important;
     color: white !important;
 }
 
@@ -191,11 +239,13 @@ footer {
 }
 
 .alto-contraste button {
-    background: yellow !important;
+    background-color: yellow !important;
     color: black !important;
 }
 
-/* MENU LATERAL */
+/* =====================================
+   MENU LATERAL
+===================================== */
 
 .controle-menu {
     display: none;
@@ -207,153 +257,46 @@ footer {
     display: none;
 }
 
-/* TELAS MENORES */
+/* =====================================
+   TABLETS
+===================================== */
 
-@media (max-width: 800px) {
+@media screen and (max-width: 800px) {
+
     .grade-cartoes {
         grid-template-columns: repeat(2, 1fr);
     }
+
 }
 
-/* CELULAR */
+/* =====================================
+   CELULARES
+===================================== */
 
-@media (max-width: 550px) {
+@media screen and (max-width: 550px) {
 
     header h1 {
         font-size: 1.6rem;
     }
 
-    /* Esconde o menu horizontal */
-    .menu-principal {
-        display: none;
+    header {
+        padding-top: 65px;
     }
-
-    /* ÍCONE FIXO NO TOPO */
-    .botao-menu {
-        display: inline-block;
-        position: fixed;
-        top: 12px;
-        left: 12px;
-        z-index: 1003;
-
-        background-color: var(--roxo);
-        color: white;
-        font-size: 26px;
-
-        padding: 8px 14px;
-        margin: 0;
-        border-radius: 8px;
-
-        cursor: pointer;
-        box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
-    }
-
-    /* MENU LATERAL */
-    .menu-lateral {
-        display: block;
-        position: fixed;
-        top: 0;
-        left: -280px;
-
-        width: 260px;
-        max-width: 85%;
-        height: 100vh;
-
-        padding: 20px;
-        background-color: var(--roxo);
-
-        z-index: 1004;
-        transition: left 0.3s ease;
-        overflow-y: auto;
-    }
-
-    .menu-lateral h2 {
-        color: white;
-        margin: 35px 0 25px;
-    }
-
-    .menu-lateral a {
-        display: block;
-        color: white;
-        text-decoration: none;
-
-        padding: 13px 10px;
-        margin-bottom: 8px;
-        border-radius: 8px;
-    }
-
-    .menu-lateral a:hover {
-        background-color: #8c5ba8;
-    }
-
-    /* FECHAR MENU */
-    .fechar-menu {
-        display: block;
-        color: white;
-        font-size: 32px;
-        text-align: right;
-        cursor: pointer;
-    }
-
-    /* ABRIR MENU */
-    #controleMenu:checked ~ .menu-lateral {
-        left: 0;
-    }
-
-    /* FUNDO ESCURO */
-    #controleMenu:checked ~ .fundo-menu {
-        display: block;
-        position: fixed;
-        inset: 0;
-
-        background-color: rgba(0, 0, 0, 0.4);
-        z-index: 1002;
-    }
-
-    /* CARTÕES */
-    .grade-cartoes {
-        grid-template-columns: 1fr;
-    }
-
-    .conteudo,
-    .pagina-violencia,
-    .recursos {
-        width: calc(100% - 24px);
-        margin: 18px auto;
-    }
-}
-
-/* =====================================
-   MENU LATERAL FIXO PARA CELULAR
-===================================== */
-
-/* Esconde o checkbox */
-.controle-menu {
-    display: none;
-}
-
-/* Elementos do menu escondidos no computador */
-.botao-menu,
-.menu-lateral,
-.fundo-menu {
-    display: none;
-}
-
-/* Configuração para celular */
-@media screen and (max-width: 550px) {
 
     /* Esconde o menu horizontal */
+
     .menu-principal {
         display: none !important;
     }
 
-    /* Botão fixo no topo */
+    /* ÍCONE FIXO NO TOPO */
+
     .botao-menu {
         display: flex !important;
         position: fixed !important;
 
-        top: 12px !important;
-        left: 12px !important;
+        top: 10px !important;
+        left: 10px !important;
 
         width: 48px;
         height: 44px;
@@ -361,8 +304,8 @@ footer {
         align-items: center;
         justify-content: center;
 
-        background-color: #713b91;
-        color: #ffffff;
+        background-color: var(--roxo);
+        color: white;
 
         font-size: 28px;
         font-weight: bold;
@@ -375,23 +318,24 @@ footer {
         box-shadow: 0 3px 8px rgba(0, 0, 0, 0.20);
     }
 
-    /* Menu lateral */
+    /* MENU LATERAL */
+
     .menu-lateral {
         display: block !important;
 
         position: fixed !important;
-        top: 0;
+        top: 0 !important;
         left: -290px;
 
         width: 260px;
         max-width: 85%;
+
         height: 100vh;
         height: 100dvh;
 
         padding: 20px;
-        box-sizing: border-box;
 
-        background-color: #713b91;
+        background-color: var(--roxo);
 
         z-index: 100001 !important;
 
@@ -400,18 +344,15 @@ footer {
         transition: left 0.3s ease;
     }
 
-    /* Título do menu */
     .menu-lateral h2 {
-        color: #ffffff;
-        margin-top: 45px;
-        margin-bottom: 25px;
+        color: white;
+        margin: 45px 0 25px;
     }
 
-    /* Links */
     .menu-lateral a {
         display: block;
 
-        color: #ffffff;
+        color: white;
         text-decoration: none;
 
         padding: 13px 10px;
@@ -424,18 +365,24 @@ footer {
         background-color: #8c5ba8;
     }
 
-    /* Botão de fechar */
+    /* FECHAR MENU */
+
     .fechar-menu {
         display: block;
-
-        color: #ffffff;
+        color: white;
         font-size: 32px;
         text-align: right;
-
         cursor: pointer;
     }
 
-    /* Fundo escuro */
+    /* ABRIR MENU */
+
+    #controleMenu:checked ~ .menu-lateral {
+        left: 0;
+    }
+
+    /* FUNDO ESCURO */
+
     .fundo-menu {
         display: none;
 
@@ -447,107 +394,23 @@ footer {
         z-index: 100000 !important;
     }
 
-    /* Abre o menu */
-    #controleMenu:checked ~ .menu-lateral {
-        left: 0;
-    }
-
     #controleMenu:checked ~ .fundo-menu {
         display: block !important;
     }
 
-}
+    /* CARTÕES */
 
-@media screen and (max-width: 550px) {
-
-    .botao-menu {
-        display: flex !important;
-        position: fixed !important;
-        top: 10px !important;
-        left: 10px !important;
-        z-index: 99999 !important;
-        width: 48px;
-        height: 44px;
-        align-items: center;
-        justify-content: center;
-        background: #713b91;
-        color: white;
-        font-size: 28px;
-        border-radius: 8px;
-        cursor: pointer;
+    .grade-cartoes {
+        grid-template-columns: 1fr;
     }
 
-    .menu-lateral {
-        display: block !important;
-        position: fixed !important;
-        top: 0 !important;
-        left: -290px;
-        width: 260px;
-        height: 100vh;
-        height: 100dvh;
-        padding: 20px;
-        box-sizing: border-box;
-        background: #713b91;
-        z-index: 100001 !important;
-        overflow-y: auto;
-        transition: left 0.3s ease;
+    /* LARGURA DO CONTEÚDO */
+
+    .conteudo,
+    .pagina-violencia,
+    .recursos {
+        width: calc(100% - 24px);
+        margin: 18px auto;
     }
 
-    #controleMenu:checked ~ .menu-lateral {
-        left: 0;
-    }
-
-    .fundo-menu {
-        display: none;
-        position: fixed !important;
-        inset: 0;
-        background: rgba(0,0,0,0.45);
-        z-index: 100000 !important;
-    }
-
-    #controleMenu:checked ~ .fundo-menu {
-        display: block !important;
-    }
-
-    .menu-principal {
-        display: none !important;
-    }
 }
-/* CORREÇÃO DO VISUAL DAS PÁGINAS */
-
-body {
-    background-color: #f8f3fc !important;
-    color: #40334a !important;
-    font-family: Arial, sans-serif;
-}
-
-header {
-    background-color: #713b91;
-    color: #ffffff;
-}
-
-.introducao,
-.caixa,
-.cartao,
-.aviso {
-    background-color: #ffffff !important;
-    color: #40334a !important;
-}
-
-.introducao p,
-.cartao p,
-.caixa p,
-.caixa li,
-.aviso p {
-    color: #40334a !important;
-    visibility: visible !important;
-    opacity: 1 !important;
-}
-
-.cartao h3,
-.introducao h2,
-.caixa h2,
-.aviso h3 {
-    color: #713b91;
-}
-
